@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title description">
+  <title id="title">Alex Morgan avatar</title>
+  <desc id="description">A stylized portrait of Alex Morgan</desc>
+  <rect width="720" height="720" rx="360" fill="#1d2028"/>
+  <circle cx="360" cy="286" r="168" fill="#d3a77d"/>
+  <path d="M192 277c0-142 76-230 190-230 125 0 202 103 178 242-58-32-106-91-126-143-43 78-121 126-242 131Z" fill="#23242a"/>
+  <circle cx="214" cy="310" r="42" fill="#c69670"/>
+  <circle cx="506" cy="310" r="42" fill="#c69670"/>
+  <ellipse cx="295" cy="294" rx="13" ry="16" fill="#30251f"/>
+  <ellipse cx="425" cy="294" rx="13" ry="16" fill="#30251f"/>
+  <path d="M360 309c-12 43-16 70 14 78" fill="none" stroke="#9d6d53" stroke-width="10" stroke-linecap="round"/>
+  <path d="M309 421c31 27 71 27 102 0" fill="none" stroke="#7d4d3e" stroke-width="12" stroke-linecap="round"/>
+  <path d="M112 720c13-174 99-260 248-260s235 86 248 260Z" fill="#30343e"/>
+  <path d="M295 477l65 67 65-67 48 243H247Z" fill="#252831"/>
+  <path d="M322 535l38 36 38-36" fill="none" stroke="#c9f36a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
